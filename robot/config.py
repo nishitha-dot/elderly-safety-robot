@@ -1,0 +1,37 @@
+PIN_TRIG      = 23
+PIN_ECHO      = 24
+PIN_PIR       = 17
+PIN_EMERGENCY = 27
+
+PIN_SERVO_PAN  = 12
+PIN_SERVO_TILT = 13
+
+# L298N Motor Driver
+PIN_IN1 = 20
+PIN_IN2 = 21
+PIN_ENA = 18
+PIN_IN3 = 22
+PIN_IN4 = 25
+PIN_ENB = 19
+
+PIN_BUZZER     = 5
+PIN_LED_GREEN  = 6
+PIN_LED_YELLOW = 16
+PIN_LED_RED    = 26
+
+MOTOR_PWM_HZ = 1000
+MAX_DUTY     = 1.0
+
+D_MIN = 0.6
+D_MAX = 2.0
+SEARCH_TIMEOUT_S = 8
+PAN_DEADBAND_DEG = 12
+PAN_INVERT = False
+
+MQTT_BROKER = "192.168.1.50"
+MQTT_PORT   = 1883
+MQTT_BASE   = "elderly/robot"
+
+DB_FILE = "/home/pi/robot_events.db"
+ALERT_DIR = "/home/pi/alerts"
+BATTERY_PLACEHOLDER = 82

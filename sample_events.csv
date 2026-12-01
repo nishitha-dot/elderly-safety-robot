@@ -1,0 +1,5 @@
+timestamp,kind,value
+1796124044.0592992,status,forward
+1796124045.0593042,distance,1.48
+1796124046.0594845,motion,True
+1796124047.0594857,emergency,pressed
